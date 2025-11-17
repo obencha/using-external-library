@@ -1,2 +1,2 @@
 app: main.c
-	gcc main.c stuff.c -o app
+	gcc -Wall -Wextra -pedantic main.c stuff.c -o app

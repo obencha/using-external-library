@@ -14,6 +14,7 @@ void tempConversionExample(){
     printf("That is: %fC\n", tempC);
 }
 
-void main(){
+int main(){
     
+    return 0;
 }
