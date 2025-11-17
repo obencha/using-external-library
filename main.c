@@ -1,6 +1,5 @@
 #include <stdio.h>
-
-float convert(float);
+#include "main.h"
 
 void main(){
     float temp;
