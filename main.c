@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include "stuff.h"
 
-void main(){
+void tempConversionExample(){
     float temp;
     float tempC;
 
@@ -12,4 +12,8 @@ void main(){
 
     printf("You entered: %fF\n", temp);
     printf("That is: %fC\n", tempC);
+}
+
+void main(){
+    
 }
