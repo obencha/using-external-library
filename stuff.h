@@ -1,1 +1,1 @@
-float convert(float);
+float convert(float); //Convert faranheit input to celsius output
